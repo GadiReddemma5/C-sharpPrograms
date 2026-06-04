@@ -1,0 +1,14 @@
+C:\Users\gadir\OneDrive\Desktop\dotnet\MyfirstApp\bin\Debug\net10.0\MyfirstApp.exe
+C:\Users\gadir\OneDrive\Desktop\dotnet\MyfirstApp\bin\Debug\net10.0\MyfirstApp.deps.json
+C:\Users\gadir\OneDrive\Desktop\dotnet\MyfirstApp\bin\Debug\net10.0\MyfirstApp.runtimeconfig.json
+C:\Users\gadir\OneDrive\Desktop\dotnet\MyfirstApp\bin\Debug\net10.0\MyfirstApp.dll
+C:\Users\gadir\OneDrive\Desktop\dotnet\MyfirstApp\bin\Debug\net10.0\MyfirstApp.pdb
+C:\Users\gadir\OneDrive\Desktop\dotnet\MyfirstApp\obj\Debug\net10.0\MyfirstApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gadir\OneDrive\Desktop\dotnet\MyfirstApp\obj\Debug\net10.0\MyfirstApp.AssemblyInfoInputs.cache
+C:\Users\gadir\OneDrive\Desktop\dotnet\MyfirstApp\obj\Debug\net10.0\MyfirstApp.AssemblyInfo.cs
+C:\Users\gadir\OneDrive\Desktop\dotnet\MyfirstApp\obj\Debug\net10.0\MyfirstApp.csproj.CoreCompileInputs.cache
+C:\Users\gadir\OneDrive\Desktop\dotnet\MyfirstApp\obj\Debug\net10.0\MyfirstApp.dll
+C:\Users\gadir\OneDrive\Desktop\dotnet\MyfirstApp\obj\Debug\net10.0\refint\MyfirstApp.dll
+C:\Users\gadir\OneDrive\Desktop\dotnet\MyfirstApp\obj\Debug\net10.0\MyfirstApp.pdb
+C:\Users\gadir\OneDrive\Desktop\dotnet\MyfirstApp\obj\Debug\net10.0\MyfirstApp.genruntimeconfig.cache
+C:\Users\gadir\OneDrive\Desktop\dotnet\MyfirstApp\obj\Debug\net10.0\ref\MyfirstApp.dll

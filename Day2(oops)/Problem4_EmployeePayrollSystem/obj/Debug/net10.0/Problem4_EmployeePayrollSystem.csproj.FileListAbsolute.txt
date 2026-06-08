@@ -1,0 +1,14 @@
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem4_EmployeePayrollSystem\bin\Debug\net10.0\Problem4_EmployeePayrollSystem.exe
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem4_EmployeePayrollSystem\bin\Debug\net10.0\Problem4_EmployeePayrollSystem.deps.json
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem4_EmployeePayrollSystem\bin\Debug\net10.0\Problem4_EmployeePayrollSystem.runtimeconfig.json
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem4_EmployeePayrollSystem\bin\Debug\net10.0\Problem4_EmployeePayrollSystem.dll
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem4_EmployeePayrollSystem\bin\Debug\net10.0\Problem4_EmployeePayrollSystem.pdb
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem4_EmployeePayrollSystem\obj\Debug\net10.0\Problem4_EmployeePayrollSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem4_EmployeePayrollSystem\obj\Debug\net10.0\Problem4_EmployeePayrollSystem.AssemblyInfoInputs.cache
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem4_EmployeePayrollSystem\obj\Debug\net10.0\Problem4_EmployeePayrollSystem.AssemblyInfo.cs
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem4_EmployeePayrollSystem\obj\Debug\net10.0\Problem4_EmployeePayrollSystem.csproj.CoreCompileInputs.cache
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem4_EmployeePayrollSystem\obj\Debug\net10.0\Problem4_EmployeePayrollSystem.dll
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem4_EmployeePayrollSystem\obj\Debug\net10.0\refint\Problem4_EmployeePayrollSystem.dll
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem4_EmployeePayrollSystem\obj\Debug\net10.0\Problem4_EmployeePayrollSystem.pdb
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem4_EmployeePayrollSystem\obj\Debug\net10.0\Problem4_EmployeePayrollSystem.genruntimeconfig.cache
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem4_EmployeePayrollSystem\obj\Debug\net10.0\ref\Problem4_EmployeePayrollSystem.dll

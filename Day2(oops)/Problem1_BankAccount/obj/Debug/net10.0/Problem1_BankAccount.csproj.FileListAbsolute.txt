@@ -1,0 +1,14 @@
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem1_BankAccount\bin\Debug\net10.0\Problem1_BankAccount.exe
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem1_BankAccount\bin\Debug\net10.0\Problem1_BankAccount.deps.json
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem1_BankAccount\bin\Debug\net10.0\Problem1_BankAccount.runtimeconfig.json
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem1_BankAccount\bin\Debug\net10.0\Problem1_BankAccount.dll
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem1_BankAccount\bin\Debug\net10.0\Problem1_BankAccount.pdb
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem1_BankAccount\obj\Debug\net10.0\Problem1_BankAccount.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem1_BankAccount\obj\Debug\net10.0\Problem1_BankAccount.AssemblyInfoInputs.cache
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem1_BankAccount\obj\Debug\net10.0\Problem1_BankAccount.AssemblyInfo.cs
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem1_BankAccount\obj\Debug\net10.0\Problem1_BankAccount.csproj.CoreCompileInputs.cache
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem1_BankAccount\obj\Debug\net10.0\Problem1_BankAccount.dll
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem1_BankAccount\obj\Debug\net10.0\refint\Problem1_BankAccount.dll
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem1_BankAccount\obj\Debug\net10.0\Problem1_BankAccount.pdb
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem1_BankAccount\obj\Debug\net10.0\Problem1_BankAccount.genruntimeconfig.cache
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem1_BankAccount\obj\Debug\net10.0\ref\Problem1_BankAccount.dll

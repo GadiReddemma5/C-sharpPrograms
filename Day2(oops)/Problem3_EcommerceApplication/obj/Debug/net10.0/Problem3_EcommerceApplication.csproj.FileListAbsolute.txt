@@ -1,0 +1,14 @@
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem3_EcommerceApplication\bin\Debug\net10.0\Problem3_EcommerceApplication.exe
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem3_EcommerceApplication\bin\Debug\net10.0\Problem3_EcommerceApplication.deps.json
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem3_EcommerceApplication\bin\Debug\net10.0\Problem3_EcommerceApplication.runtimeconfig.json
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem3_EcommerceApplication\bin\Debug\net10.0\Problem3_EcommerceApplication.dll
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem3_EcommerceApplication\bin\Debug\net10.0\Problem3_EcommerceApplication.pdb
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem3_EcommerceApplication\obj\Debug\net10.0\Problem3_EcommerceApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem3_EcommerceApplication\obj\Debug\net10.0\Problem3_EcommerceApplication.AssemblyInfoInputs.cache
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem3_EcommerceApplication\obj\Debug\net10.0\Problem3_EcommerceApplication.AssemblyInfo.cs
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem3_EcommerceApplication\obj\Debug\net10.0\Problem3_EcommerceApplication.csproj.CoreCompileInputs.cache
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem3_EcommerceApplication\obj\Debug\net10.0\Problem3_EcommerceApplication.dll
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem3_EcommerceApplication\obj\Debug\net10.0\refint\Problem3_EcommerceApplication.dll
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem3_EcommerceApplication\obj\Debug\net10.0\Problem3_EcommerceApplication.pdb
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem3_EcommerceApplication\obj\Debug\net10.0\Problem3_EcommerceApplication.genruntimeconfig.cache
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day2(oops)\Problem3_EcommerceApplication\obj\Debug\net10.0\ref\Problem3_EcommerceApplication.dll

@@ -1,0 +1,14 @@
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day3(programs)\Program1\bin\Debug\net10.0\Program1.exe
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day3(programs)\Program1\bin\Debug\net10.0\Program1.deps.json
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day3(programs)\Program1\bin\Debug\net10.0\Program1.runtimeconfig.json
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day3(programs)\Program1\bin\Debug\net10.0\Program1.dll
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day3(programs)\Program1\bin\Debug\net10.0\Program1.pdb
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day3(programs)\Program1\obj\Debug\net10.0\Program1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day3(programs)\Program1\obj\Debug\net10.0\Program1.AssemblyInfoInputs.cache
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day3(programs)\Program1\obj\Debug\net10.0\Program1.AssemblyInfo.cs
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day3(programs)\Program1\obj\Debug\net10.0\Program1.csproj.CoreCompileInputs.cache
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day3(programs)\Program1\obj\Debug\net10.0\Program1.dll
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day3(programs)\Program1\obj\Debug\net10.0\refint\Program1.dll
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day3(programs)\Program1\obj\Debug\net10.0\Program1.pdb
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day3(programs)\Program1\obj\Debug\net10.0\Program1.genruntimeconfig.cache
+C:\Users\gadir\OneDrive\Desktop\dotnet\Day3(programs)\Program1\obj\Debug\net10.0\ref\Program1.dll
